@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hello there, I'm KristenC3782 👋
 
-<!--
-**KristenC3782/KristenC3782** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Code is poetry.
 
-Here are some ideas to get you started:
+I'm a computer science student. Open source believer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- `Python & SQL`
+- `TypeScript & Node.js`
+- `Haskell`
+- `Kotlin`
+- `Dart`
+- `Scala`
+
+## Off-screen
+
+- Enjoys tabletop RPGs
+- Collecting hobbies faster than time
+
+## Curious about
+
+- APIs
+- web performance
+- side projects
+
+## Currently
+
+- 📚 Learning R and Perl
+- 📍 Around New Haven, US
+- 🧪 Exploring APIs
+
+## Quick intro
+
+- 📍 Based in New Haven, US
+- 💬 Ask me about Python
+- ⚡ Enjoys reading papers
+
+_Thanks for stopping by!_
